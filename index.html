@@ -2836,6 +2836,22 @@ document.getElementById("cartCount")
 document.getElementById("bottomCartCount")
 .innerText = count;
 
+  const floatingCart =
+document.getElementById("floatingViewCart");
+
+const floatingCount =
+document.getElementById("floatingCartCount");
+
+if (floatingCart && floatingCount) {
+  if (count > 0) {
+    floatingCart.style.display = "flex";
+    floatingCount.innerText =
+      count + (count === 1 ? " item" : " items");
+  } else {
+    floatingCart.style.display = "none";
+  }
+}
+
 document.getElementById("subtotal")
 .innerText = subtotal;
 
