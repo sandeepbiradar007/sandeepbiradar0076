@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.royalxquick.grocery",
+        "sha256_cert_fingerprints": ["B3:74:A2:F5:C8:11:69:00:39:BC:AB:4B:34:C1:14:9E:BE:AF:B1:AA:69:97:AD:1D:2E:49:F1:BA:E7:FD:FE:FF"]
+      }
+    }]
